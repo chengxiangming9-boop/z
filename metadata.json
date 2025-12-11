@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Lizi - AI Particle Flow",
+  "description": "An interactive, AI-driven particle simulation. Describe a mood, element, or physics phenomenon, and watch the particle engine adapt instantly using the Gemini API.",
+  "requestFramePermissions": []
+}
